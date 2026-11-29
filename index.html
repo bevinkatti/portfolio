@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
   <title>Abhishek Bevinkatti - Computer Science (AI & ML) Undergraduate</title>
   <meta name="description"
-    content="Abhishek Bevinkatti - Computer Science (AI & ML) undergraduate building backend systems, AI applications, and developer tools through hands-on projects and open-source contributions." />
+    content="Abhishek Bevinkatti - CS (AI & ML) undergraduate building backend systems, AI applications, and developer tools through hands-on projects and open-source contributions." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet"
@@ -345,53 +345,16 @@
       -webkit-text-stroke: .8px rgba(2, 4, 10, .82);
     }
 
-    .hero-cta-bar {
+    .hero-socials {
       display: flex;
       align-items: center;
-      gap: 0;
-      border: 1px solid rgba(240, 237, 230, .16);
-      border-radius: 4px;
-      max-width: min(500px, 100%);
-      overflow: hidden;
-      background: linear-gradient(135deg, rgba(240, 237, 230, .055) 0%, rgba(8, 12, 24, .22) 100%);
-      -webkit-backdrop-filter: blur(4px);
-      backdrop-filter: blur(4px);
-      box-shadow: inset 0 1px 0 rgba(240, 237, 230, .08);
+      gap: 20px;
+      margin-left: 5px;
     }
 
-    .hero-cta-bar input {
-      flex: 1;
-      min-width: 0;
-      background: transparent;
-      border: none;
-      outline: none;
-      color: rgba(240, 237, 230, .62);
-      font: inherit;
-      font-size: 13px;
-      padding: 16px 20px;
-      pointer-events: none;
-    }
-
-    .hero-cta-btn {
-      flex-shrink: 0;
-      background: var(--bone);
-      color: #000;
-      min-height: 44px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 12px;
-      font-weight: 500;
-      letter-spacing: .05em;
-      text-transform: uppercase;
-      padding: 14px 22px;
-      border-left: 1px solid var(--rule2);
-      transition: background .2s, color .2s;
-      white-space: nowrap;
-    }
-
-    .hero-cta-btn:hover {
-      background: #fff
+    .hero-social svg {
+      width: 29px;
+      height: 29px;
     }
 
     /* ticker */
@@ -437,16 +400,6 @@
         font-size: .88rem;
         line-height: 1.6;
         margin-bottom: 16px
-      }
-
-      .hero-cta-bar input {
-        font-size: 12px;
-        padding: 13px 12px
-      }
-
-      .hero-cta-btn {
-        padding: 13px 16px;
-        font-size: 11px
       }
     }
 
@@ -1029,7 +982,8 @@
       color: var(--bone)
     }
 
-    .contact-link-icon {
+    .contact-link-icon,
+    .hero-social {
       width: 42px;
       height: 42px;
       flex-shrink: 0;
@@ -1051,11 +1005,21 @@
       height: 17px
     }
 
-    .contact-link:hover .contact-link-icon {
+    .contact-link:hover .contact-link-icon,
+    .hero-social:hover {
       color: var(--bone);
       border-color: rgba(240, 237, 230, .35);
       background: rgba(240, 237, 230, .06);
       transform: translateX(2px);
+    }
+
+    .hero-social {
+      width: 44px;
+      height: 44px;
+    }
+
+    .hero-social:hover {
+      transform: translateY(-2px);
     }
 
     @media(max-width:620px) {
@@ -1281,9 +1245,21 @@
       <h1 class="hero-headline">Building systems that are useful &amp; measurable.</h1>
       <p class="hero-sub">Learning through hands-on projects in software engineering, backend systems, AI applications,
         and developer tools, while contributing to open source.</p>
-      <div class="hero-cta-bar">
-        <input type="text" value="Have something?" readonly aria-hidden="true" />
-        <a href="#contact" class="hero-cta-btn">Say hello</a>
+      <div class="hero-socials">
+        <a class="hero-social" href="https://github.com/bevinkatti" target="_blank" rel="noopener" aria-label="GitHub"
+          title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M12 1.5C6.2 1.5 1.5 6.2 1.5 12c0 4.64 3.01 8.58 7.18 9.97.52.1.72-.22.72-.5v-1.76c-2.92.64-3.54-1.41-3.54-1.41-.48-1.22-1.17-1.54-1.17-1.54-.95-.65.07-.64.07-.64 1.06.07 1.61 1.08 1.61 1.08.94 1.6 2.46 1.14 3.06.87.09-.68.37-1.14.67-1.4-2.33-.27-4.78-1.17-4.78-5.19 0-1.15.41-2.08 1.08-2.82-.11-.27-.47-1.33.1-2.78 0 0 .88-.28 2.89 1.08a10.02 10.02 0 0 1 5.26 0c2.01-1.36 2.89-1.08 2.89-1.08.57 1.45.21 2.51.1 2.78.67.74 1.08 1.67 1.08 2.82 0 4.03-2.46 4.92-4.8 5.18.38.33.72.97.72 1.95v2.9c0 .28.19.61.73.5A10.51 10.51 0 0 0 22.5 12c0-5.8-4.7-10.5-10.5-10.5Z" />
+          </svg>
+        </a>
+        <a class="hero-social" href="https://linkedin.com/in/abhishekbevinkatti" target="_blank" rel="noopener"
+          aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+          </svg>
+        </a>
       </div>
     </div>
     <div class="ticker">
