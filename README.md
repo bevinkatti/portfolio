@@ -2,7 +2,7 @@
 
 Built as a single HTML file for easy deployment.
 
-# Portfolio Website
+# View live
 
 
 [Live : ```bevinkatti-portfolio.vercel.app```](https://bevinkatti-portfolio.vercel.app/)
